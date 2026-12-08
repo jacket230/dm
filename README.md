@@ -1,3 +1,4 @@
+2026-12更新
 已迁移: https://github.com/damaiqiangpiao/damai
 
 抢票说明（大麦、猫眼、纷玩岛），分几个流派。v4 v5
